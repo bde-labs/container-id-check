@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "container-id-check"
+version = "0.1.0"
+description = "Check one saved container identification: owner letters, category U J or Z, and an unchecked final digit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["container", "identification", "equipment-category", "owner-code", "offline", "checker"]
+
+[project.scripts]
+container-id-check = "container_id_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/container-id-check"
+Repository = "https://github.com/bde-labs/container-id-check"
+Issues = "https://github.com/bde-labs/container-id-check/issues"
+
+[tool.setuptools]
+packages = ["container_id_check"]
